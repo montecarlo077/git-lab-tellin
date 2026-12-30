@@ -12,17 +12,17 @@
 
 - `informatics/labs/` — лабораторные работы по информатике (исходные файлы в `src/`, описание в README);
 - `programming/` — лабораторные работы по программированию;
-- `certificates/` — сертификаты о прохождении курсов;
 - `docs/` — страница проекта для GitHub Pages.
 
 ## Пройденные курсы
 
-- «Системы контроля версий (GIT)» — Hexlet — [сертификат](certificates/course-1.pdf);
-- «Основы Git и GitHub» — Stepik — [сертификат](certificates/course-2.pdf).
+- «Основы Git и GitHub» — Stepik — [сертификат](https://stepik.org/cert/3448750);
+- «Система контроля версий. Git/Gitlab» — Stepik — курс пройден, сертификат курсом не предусмотрен — [страница курса](https://stepik.org/course/263483).
 
 ## Страница проекта
 
-После публикации GitHub Pages адрес страницы: https://tellin-ik.github.io/git-lab-tellin
+После публикации GitHub Pages адрес страницы: https://montecarlo077.github.io/git-lab-tellin/
+
 
 ## Как проверить работы
 
