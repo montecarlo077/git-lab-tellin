@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Служебные и личные файлы
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
